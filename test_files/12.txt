@@ -1,0 +1,23 @@
+Nikhil Sharma
+Software Engineer | Hyderabad, India
++91 90001 77889 | nikhil.sharma.dev@gmail.com | github.com/nikhilsharma-in
+
+SKILLS
+Python, FastAPI, PostgreSQL, Scikit-learn, Pandas, NumPy, Docker, Git, REST APIs, Unit Testing
+
+WORK EXPERIENCE
+Software Engineer (Full-Time)
+Nimbus Data Systems | Hyderabad, India | Jul 2024 - Jun 2026
+- Built high-throughput REST APIs in Python and FastAPI backed by PostgreSQL.
+- Containerized scoring microservices with Docker and enforced Unit Testing coverage using Git workflows.
+
+Software Engineering Intern
+Nimbus Data Systems | Hyderabad, India | Jan 2024 - Jun 2024
+- Assisted backend engineers with Pandas and NumPy data preparation scripts and API bug fixes.
+
+Machine Learning Intern
+FinPulse AI | Bengaluru, India | May 2023 - Aug 2023
+- Prototyped customer churn classification models in Scikit-learn under senior mentorship.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, IIIT Hyderabad | 2020 - 2024

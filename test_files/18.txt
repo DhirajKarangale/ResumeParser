@@ -1,0 +1,24 @@
+Aditi Chatterjee
+Senior Platform Engineer | Kolkata, India
++91 98301 55924 | aditi.chatterjee@gmail.com | github.com/aditichatterjee-infra
+
+SUMMARY
+Platform engineer helping product teams go from prototype to production with swift delivery and zero operational rust.
+
+SKILLS
+Python, PostgreSQL, FastAPI, Docker, Kubernetes, Redis, AWS, Terraform, TypeScript, Linux, Git
+
+EXPERIENCE
+Senior Platform Engineer
+Hooghly Systems | Kolkata, India | Apr 2025 - Sep 2026
+- Built internal developer portals in Python, FastAPI, and TypeScript backed by PostgreSQL and Redis.
+- Led go-live readiness reviews and helped junior developers excel during production architecture critiques.
+- Launched a multi-region Kubernetes and Terraform overhaul in spring 2026 to spark faster release velocity.
+
+Backend Engineer
+Bengal Cloud Labs | Kolkata, India | Apr 2022 - Mar 2025
+- Designed automated incident playbooks so on-call teams react quickly to alert spikes without manual toil.
+- Containerized Linux microservices with Docker on AWS and maintained clean Git deployment pipelines.
+
+EDUCATION
+B.E. in Computer Science, Jadavpur University | 2018 - 2022

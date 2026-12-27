@@ -1,0 +1,30 @@
+Abhishek Tiwari
+Software Engineer in Test | Hyderabad, India
++91 97012 38941 | abhishek.tiwari.qa@gmail.com | github.com/atiwari-qa
+
+SKILLS
+Python, Pytest, Selenium, Playwright, Java, Jenkins, Postman, SQL, API Testing, CI/CD
+
+WORK EXPERIENCE
+Software Engineer in Test
+MedVantage Health | Hyderabad, India | May 2023 - Oct 2025
+Reporting Manager: Kavita Joshi (k.joshi@medvantage.in)
+- Built end-to-end browser test suites in Playwright and Python using Pytest fixtures and parallel runners.
+- Designed automated API Testing collections in Postman integrated into Jenkins CI/CD pipelines.
+- Verified database state integrity with SQL assertions across patient scheduling workflows.
+
+QA Automation Engineer
+ZyroLabs India | Hyderabad, India | May 2021 - Apr 2023
+Supervisor: Dr. Vikram Deswal (vdeswal@zyrolabs.in)
+- Developed cross-browser Selenium WebDriver frameworks in Java for enterprise SaaS portals.
+- Reduced regression test execution time from 6 hours to 45 minutes via Jenkins parallelization.
+
+EDUCATION
+B.Tech in Computer Engineering, Jawaharlal Nehru Technological University, Hyderabad | 2017 - 2021
+
+REFERENCES
+Prakash Kulkarni, Director of Engineering, MedVantage Health
+Email: prakash.kulkarni@medvantage.in | Phone: +91 98480 11294
+
+Meenal Verma, VP of Product, ZyroLabs India
+Email: meenal.verma@zyrolabs.in | Phone: +91 98490 22761

@@ -1,0 +1,23 @@
+Senior Product Manager | Bengaluru, India
+Email: pm.candidate2026@gmail.com | Phone: +91 99001 58432
+
+SUMMARY
+Product manager with experience launching B2B payments, self-serve onboarding, and analytics-driven growth features in fast-paced fintech teams.
+
+SKILLS
+Product Strategy, Roadmapping, Jira, Confluence, SQL, Mixpanel, Amplitude, Agile, Scrum, A/B Testing, User Stories
+
+WORK EXPERIENCE
+Product Manager
+RupeeFlow Fintech | Bengaluru, India | Jun 2023 - May 2026
+- Owned Product Strategy and quarterly Roadmapping for commercial treasury and vendor payout products.
+- Analyzed onboarding funnel drop-offs using SQL, Mixpanel, and Amplitude, raising activation by 22%.
+- Led cross-functional Scrum sprints, backlog grooming in Jira, and PRD documentation in Confluence.
+
+Associate Product Manager
+QuickSettle Pay | Bengaluru, India | Jun 2021 - May 2023
+- Wrote detailed User Stories and acceptance criteria in an Agile delivery environment.
+- Designed A/B Testing experiments on merchant checkout pricing tiers in partnership with UX and engineering.
+
+EDUCATION
+B.Tech in Economics & Engineering, BITS Pilani | 2017 - 2021

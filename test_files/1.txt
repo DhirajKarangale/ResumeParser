@@ -1,0 +1,54 @@
+Dhiraj Karangale
+AI Engineer | Forward Deployed Engineer | Pune, India
+7620320595 | dakarangale02@gmail.com | linkedin.com/in/dhirajkarangale | github.com/dhirajkarangale | dhirajkarangale.vercel.app
+
+SKILLS
+Languages & Fundamentals: Python (AsyncIO), SQL, TypeScript, JavaScript, Data Structures & Algorithms, System Design
+Agentic AI: Generative AI (GenAI), LLMS, AI Agents, Agentic Workflows, LLM Orchestration, Multi-Agent (ReAct, Map-Reduce), LangGraph, LangChain, Model Context Protocol (MCP), Claude Agent SDK, Google ADK, A2A Protocol, Tools, Function Calling, Web Search, Web Scraping, Agent Memory, LLM Gateway
+RAG & Models: Retrieval-Augmented Generation (Hybrid RAG, Multimodal RAG), Vector DB, Cross-Encoder Reranking, BM25, NLP, Vision-Language Models, AI Image Forensics, Fine-tuning (LoRA/PEFT), PyTorch, Hugging Face, Faster-Whisper, OpenAI (GPT)
+Evals & Guardrails: Prompt Engineering, Context Engineering, Structured Outputs, Prompt & Semantic Caching, Token & Latency Optimization, LLM Evaluation, LLM Observability, LLM-as-a-Judge, LangSmith, Langfuse, Ragas, AI Guardrails, Zero-Trust RBAC
+Full-Stack & Cloud: FastAPI, React, Node.js, PostgreSQL, REST APIs, Microservices, Redis Streams, Dead-Letter Queues (DLQ), Exponential Backoff, SSE, WebSockets, Docker, Kubernetes, CI/CD, AWS (Bedrock, S3), GCP (Vertex AI, Cloud Run), Snowflake Cortex
+
+WORK EXPERIENCE
+Specialist Programmer (AI/GenAI Engineer)
+Infosys | Pune, Maharashtra, India | Aug 2024 - Present
+Summary: Built enterprise AI agents, LLM orchestration, intelligent document processing (IDP), Text-to-SQL, and microservices.
+- Built DB Wiki, an enterprise NL2SQL (Natural Language to SQL) platform for plain-English queries over 2,500+ tables.
+- Orchestrated DB Wiki's LangGraph multi-agent pipeline (Navigator, ReAct Planner, CTE SQL Writer, Validator).
+- Generated searchable LLM wikis from PostgreSQL system catalogs with MD5 schema-drift tracking for Text-to-SQL.
+- Slashed latency 40% and token cost 50% via a two-tier BM25/TF-IDF cache, prompt caching, and token-headroom management.
+- Mitigated hallucinated SQL via deterministic-to-semantic validation, auto-retry, RBAC, and prompt-injection defense.
+- Developed Universal Document Extraction (UDE), a schema-driven IDP system on GCP Cloud Run (Google Buildathon Winner).
+- Parsed PDFs, images, Excel, and CSV via layout-aware OCR, table recognition, and confidence-based reprocessing.
+- Reduced business processing time 80% in UDE; validated structured outputs via LLM-as-a-Judge evals.
+- Cut Process Design Document creation to under 5 min (95%+ faster) via Transcript-to-PDD (meeting videos/transcripts).
+- Applied LangGraph HITL pause/resume checkpointing, context compaction, and OCR/VLM mapping video frames to requirements.
+- Scaled FastAPI and Redis Streams consumer groups on AWS/GCP, streaming real-time SSE to React micro-frontend.
+- Boosted API throughput 25% (PostgreSQL B-Tree indexes); built pdf-ppt-export-react (npm, 1.1K+, 7+ projects, 3 teams).
+
+EDUCATION
+Bachelor of Engineering in Computer Engineering, Sinhgad College of Engineering, Pune (SPPU), CGPA: 8.18/10 | 2021-2024
+
+ACHIEVEMENTS
+- Claude Certified Architect (Professional) and Claude Certified Developer (Professional) (Anthropic).
+- Google Buildathon Winner (Best GenAI Solution and Infosys Cohere Award); featured on Google Marketplace.
+- Anthropic Push to Prod 2026 (1 of 100 of 5,000+); OpenAI Hackathon (Rank 62 of 6,000+); HackWithInfy Finalist.
+- LeetCode Knight (2,012 Rating): top 2.45% globally, 1,100+ DSA problems solved.
+- Published open-source npm libraries (5K+ downloads; satyamark-react, 4K+); 1.5M+ Play Store downloads.
+
+PROJECTS
+Customer 360 (2026) - LangGraph, MCP, Google ADK, Hybrid RAG, Snowflake Cortex, FAISS, Redis Streams
+Summary: Enterprise multi-agent AI copilot and agentic workflows unifying customer/policy data for proactive recommendations.
+- Architected a multi-agent AI copilot in Docker on Snowpark Container Services unifying PostgreSQL and Snowflake.
+- Implemented hybrid RAG (Arctic Embed, FAISS), ReAct tools, and read-only Text-to-SQL for grounded recall.
+- Engineered multi-tier agent memory (LangGraph state, Redis Streams + DLQ, episodic memory) with real-time SSE.
+- Built an LLM Gateway with multi-provider failover (Gemini, Groq Llama, Cortex) and semantic caching (-35% cost).
+- Developed an evidence-backed Next Best Action engine (MCP, Google ADK, Pydantic, RBAC); 92%+ faithfulness (LangSmith).
+
+MIRA (2026) - LangGraph, Multimodal RAG, Qdrant, VLMs, Faster-Whisper, Redis Streams, WebSockets
+Summary: Privacy-first personal AI assistant turning desktop activity into a local searchable knowledge base with voice chat.
+- Designed a privacy-first AI assistant in FastAPI, React, and TypeScript with cyclic LangGraph state machines.
+- Delivered local-first hybrid and multimodal RAG (dense search, cross-encoder reranking, temporal search) in Qdrant.
+- Indexed 1024-dim Qwen (Hugging Face) embeddings with layered memory, SQLCipher, and real-time WebSockets chat.
+- Orchestrated Redis Streams workers (perceptual-hash dedup, exponential backoff retries) and VLM enrichment.
+- Added layout-aware OCR (confidence scoring) and sub-850ms real-time Voice AI (Faster-Whisper STT/TTS).

@@ -1,0 +1,23 @@
+Shruti Menon
+Senior Cybersecurity Analyst | Gurugram, India
++91 98182 30945 | shruti.menon@secmail.org
+
+SUMMARY
+Cybersecurity specialist experienced in enterprise threat detection, vulnerability management, and incident response operations.
+
+SKILLS
+SIEM, Splunk, CrowdStrike, Network Security, Vulnerability Assessment, Penetration Testing, Firewall Administration, Incident Response, Python, Wireshark, ISO 27001
+
+WORK EXPERIENCE
+Senior Cybersecurity Analyst
+Kavach Security Solutions | Gurugram, India
+- Led tier-3 Incident Response investigations using Splunk SIEM correlation rules and CrowdStrike endpoint telemetry.
+- Directed quarterly Vulnerability Assessment and Penetration Testing audits aligned with ISO 27001 controls.
+
+Security Engineer
+NetShield India | Noida, India
+- Managed enterprise Firewall Administration, packet inspection in Wireshark, and Network Security hardening.
+- Wrote Python automation scripts to enrich threat indicators across internal alerting queues.
+
+EDUCATION
+B.Tech in Cybersecurity, Netaji Subhas University of Technology, Delhi

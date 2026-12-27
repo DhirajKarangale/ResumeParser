@@ -1,0 +1,30 @@
+Rohan Kulkarni
+Senior Backend Engineer | Bengaluru, India
++91 98452 67109 | rohan.kulkarni@outlook.com | github.com/rohankulkarni-dev
+
+SUMMARY
+Backend engineer specializing in distributed microservices, event-driven architecture, and high-throughput payment and commerce platforms.
+
+SKILLS
+Java, Spring Boot, PostgreSQL, Apache Kafka, Docker, Kubernetes, Redis, REST APIs, Microservices, JUnit, Git, Jenkins, AWS
+
+WORK EXPERIENCE
+Senior Backend Engineer
+PayBridge Technologies | Bengaluru, India | Jul 2024 - Present
+- Architected order orchestration microservices in Java and Spring Boot handling 25,000+ requests per minute.
+- Built idempotent checkout event pipelines with Apache Kafka and Redis caching, cutting p99 latency by 35%.
+- Automated container deployments to Kubernetes clusters on AWS using Jenkins CI pipelines.
+
+Software Engineer
+Deccan Cloud Systems | Bengaluru, India | Jan 2022 - Jun 2024
+- Designed multi-tenant REST APIs backed by PostgreSQL with connection pooling and read replicas.
+- Implemented comprehensive integration test suites using JUnit and Docker.
+- Migrated monolithic billing modules into containerized microservices.
+
+Junior Software Engineer
+FinEdge Software | Pune, India | Jan 2020 - Dec 2021
+- Maintained Java ledger reconciliation services and optimized PostgreSQL reporting queries.
+- Collaborated with senior engineers on API bug fixes, code reviews, and Git release branching.
+
+EDUCATION
+B.E. in Computer Science, RV College of Engineering, Bengaluru | 2015 - 2019

@@ -1,0 +1,27 @@
+Ananya Iyer
+Computer Science Graduate | Chennai, India
++91 98401 33445 | ananya.iyer2026@gmail.com | github.com/ananyaiyer
+
+SUMMARY
+Recent Computer Science graduate passionate about full-stack web engineering and applied machine learning.
+
+SKILLS
+Python, Java, React, HTML, CSS, JavaScript, SQL, MongoDB, Scikit-learn, Git
+
+INTERNSHIPS
+Data Science Intern
+InsightEdge Labs | Chennai, India | May 2026 - Aug 2026
+- Built exploratory data notebooks in Python and Scikit-learn on anonymized retail datasets.
+- Queried relational staging tables with SQL to prepare weekly feature summaries.
+
+Web Development Intern
+CampusConnect | Remote | May 2025 - Jul 2025
+- Developed responsive student portal views using React, JavaScript, HTML, and CSS.
+- Integrated MongoDB document endpoints and collaborated via Git pull requests.
+
+PROJECTS
+SmartStudy Planner (2025)
+- Built a collaborative study schedule web app using Java, React, and SQL for university coursework.
+
+EDUCATION
+B.Tech in Computer Science, National Institute of Technology Tiruchirappalli | 2022 - 2026

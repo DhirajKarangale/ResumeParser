@@ -1,0 +1,20 @@
+Sandeep Patil
+Cloud Infrastructure Engineer | Pune, India
++91 98233 41892 | s.patil@gmail.com
+
+SKILLS
+AWS, Terraform, Linux, VMware, Active Directory, PowerShell, Python, Networking, Cisco, Docker, Ansible
+
+EXPERIENCE
+Cloud Infrastructure Engineer
+Apex Infotech India | Pune, India | 03/2022 - 09/2024
+- Automated multi-account AWS infrastructure provisioning using Terraform and Ansible playbooks.
+- Managed containerized Linux workloads with Docker and wrote Python health-check utilities.
+
+Systems Administrator
+MahaFin Services | Pune, India | 2019 - 2022
+- Administered VMware clusters, Active Directory domains, and Cisco office Networking switches.
+- Automated user onboarding and server patching via PowerShell scripts.
+
+EDUCATION
+B.E. in Information Technology, Vishwakarma Institute of Technology, Pune | 2015 - 2019

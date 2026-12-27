@@ -1,0 +1,28 @@
+Siddharth Rao
+Senior iOS Engineer | Bengaluru, India
++91 99451 62830 | siddharth.rao@fastmail.com | github.com/siddharthrao-ios
+
+SUMMARY
+Mobile engineer building responsive, offline-capable consumer iOS applications with clean architectures and automated release pipelines.
+
+EXPERIENCE
+Senior iOS Engineer
+FitPulse India | Bengaluru, India | Feb 2024 - Jul 2026
+- Architected reactive workout coaching flows in Swift using Combine and AVFoundation for live audio cues.
+- Integrated Firebase analytics and OAuth 2.0 authentication across wearable companion sync screens.
+- Automated iOS beta builds and release signing via Fastlane and GitHub Actions.
+
+Mobile App Developer
+Dhvani Media Labs | Kochi, India | Feb 2022 - Jan 2024
+- Built modular iOS podcast discovery screens in SwiftUI and UIKit backed by Core Data offline caching.
+- Connected mobile clients to REST APIs and GraphQL endpoints with full XCTest unit coverage.
+
+PROJECTS
+BeatSync
+- Built an offline metronome and tempo library backed by SQLite and real-time WebSockets session sync.
+
+FitTrack
+- Built a containerized workout export service packaged with Docker for personal training logs.
+
+EDUCATION
+B.Tech in Computer Science, Manipal Institute of Technology | 2017 - 2021

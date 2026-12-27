@@ -1,0 +1,27 @@
+Varun Reddy
+Senior Cloud Engineer | Hyderabad, India
++91 98492 81304 | varun.reddy@pm.me | github.com/varunreddy-cloud
+
+SKILLS
+Cloud: AWS (S3, EC2, Lambda, RDS), GCP (BigQuery, Cloud Run)
+Languages & Backend: Python (FastAPI, Pydantic, Pytest), SQL
+Infrastructure & Data: Terraform, Infrastructure as Code (IaC), Kubernetes (Helm), Docker (Docker Compose), PostgreSQL, Redis, GitHub Actions
+
+EXPERIENCE
+Senior Cloud Engineer
+Deccan Platforms | Hyderabad, India | Sep 2024 - Aug 2026
+- Built Project Helios, an internal cost-allocation portal running Python, FastAPI, and PostgreSQL on AWS EC2 and AWS RDS.
+- Deployed serverless ingestion jobs on AWS Lambda and Cloud Run writing analytics tables to BigQuery and AWS S3.
+- Packaged Kubernetes services with Helm and enforced automated test gates via Pytest and GitHub Actions.
+
+Cloud Data Engineer
+Charminar Analytics | Hyderabad, India | Sep 2021 - Aug 2024
+- Developed StreamPulse, a high-volume event router backed by Redis and Pydantic schema validation.
+- Created auto-audit-cli, an internal package managing Terraform modules and Docker Compose dev environments.
+
+PROJECTS
+DataForge
+- Built DataForge, an internal batch validation tool using SQL and AWS S3.
+
+EDUCATION
+B.Tech in Computer Science, Osmania University, Hyderabad | 2017 - 2021

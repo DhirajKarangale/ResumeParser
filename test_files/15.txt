@@ -1,0 +1,22 @@
+Karan Patel
+Senior Data Engineer | Ahmedabad, India
++91 98250 74129 | karan.patel.data@gmail.com
+
+SUMMARY
+Senior Data Engineer with 3+ years of experience building scalable batch and streaming data pipelines and cloud data warehouses.
+
+SKILLS
+Python, SQL, Apache Spark, Airflow, Snowflake, dbt, AWS, AWS S3, Redshift, Kafka, Docker
+
+WORK EXPERIENCE
+Senior Data Engineer
+Sabarmati Data Labs | Ahmedabad, India | Jan 2023 - Dec 2025
+- Designed real-time event ingestion pipelines with Kafka, Apache Spark, and Python writing to AWS S3 and Snowflake.
+- Orchestrated modular dbt transformations and Airflow DAGs deployed inside Docker containers.
+
+Data Analyst
+Gujarat Analytics | Gandhinagar, India | Jan 2020 - Dec 2022
+- Built SQL warehouse models in Redshift on AWS and automated recurring Python data validation jobs.
+
+EDUCATION
+B.Tech in Data Science, Dhirubhai Ambani Institute of Information and Communication Technology | 2015 - 2019

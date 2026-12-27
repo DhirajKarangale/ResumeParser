@@ -1,0 +1,24 @@
+Sneha Deshpande
+Healthcare Data Coordinator | Pune, India
++91 98225 60412 | linkedin.com/in/sneha-deshpande-health
+
+SUMMARY
+Clinical informatics professional bridging nursing workflows with electronic health record optimization and compliance analytics for hospital networks.
+
+SKILLS
+Epic EHR, HL7, FHIR, Clinical Documentation, HIPAA Compliance, SQL, Microsoft Excel, Data Analysis, Patient Triage
+
+EXPERIENCE
+Healthcare Data Coordinator
+Arogya Health Systems | Pune, India | Mar 2024 - Feb 2026
+- Audited clinical data exchanges across HL7 and FHIR interfaces to verify HIPAA Compliance across partner clinics.
+- Built SQL queries and Microsoft Excel pivot reports for outpatient Data Analysis and readmission tracking.
+- Trained nursing staff on standardized Clinical Documentation templates in Epic EHR.
+
+Clinical Informatics Specialist
+Sahyadri Care Hospitals | Nashik, India | Mar 2021 - Feb 2024
+- Managed acute care Patient Triage and EHR order-set rollouts across three hospital units.
+- Partnered with IT analysts to troubleshoot Epic EHR charting bottlenecks and alert fatigue.
+
+EDUCATION
+B.Sc. in Nursing, Armed Forces Medical College, Pune | 2016 - 2020

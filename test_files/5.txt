@@ -1,0 +1,21 @@
+RAJESH K. GUPTA
+Site Reliability Engineer | Noida, India
++91 98110 44291 | rajesh.gupta@proton.me
+
+SKILLS
+Terraform, Ansible, Linux, AWS, Docker, Kubernetes, Prometheus, Grafana, Bash, Python, GitHub Actions, Nginx
+
+EXPERIENCE
+Site Reliability Engineer
+Shakti Cloud Infra | Noida, India | Feb 2024 - Jul 2026
+- Maintained multi-region Kubernetes clusters and Nginx ingress controllers on AWS with 99.98% uptime.
+- Built Prometheus alerting rules and Grafana SLA dashboards for core platform services.
+- Automated zero-downtime deployment workflows using GitHub Actions and Terraform.
+
+DevOps Engineer
+Indraprastha Systems | Gurugram, India | Feb 2021 - Jan 2024
+- Provisioned Linux build servers and production VPC infrastructure with Terraform and Ansible.
+- Wrote Python and Bash automation scripts to containerize legacy workloads in Docker.
+
+EDUCATION
+B.Tech in Information Technology, Delhi Technological University | 2016 - 2020

@@ -1,0 +1,16 @@
+Priya Nair
+Data Analyst | Bengaluru, India
++91 98450 11223 | priya.nair98@gmail.com | linkedin.com/in/priyanair-data
+
+SKILLS
+SQL, Python, Pandas, Tableau, Power BI, Microsoft Excel, Data Visualization, ETL
+
+EXPERIENCE
+Data Analyst
+ClearView Analytics | Bengaluru, India | Mar 2023 - Aug 2025
+- Built weekly executive dashboards in Tableau and Power BI tracking customer retention and churn metrics.
+- Automated monthly ETL reporting scripts using Python and Pandas to replace manual Microsoft Excel spreadsheets.
+- Wrote complex SQL queries across transactional tables to support product pricing experiments.
+
+EDUCATION
+B.Tech in Information Technology, Vellore Institute of Technology | 2018 - 2022

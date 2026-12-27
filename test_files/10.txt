@@ -1,0 +1,20 @@
+Arjun Deshmukh
+Full-Stack Developer | Pune, India
++91 98230 44556 | arjun.deshmukh@yahoo.com | github.com/arjundeshmukh
+
+SKILLS
+React, TypeScript, Next.js, Node.js, Express, GraphQL, MongoDB, PostgreSQL, Tailwind CSS, AWS, Docker
+
+EXPERIENCE
+Lead Frontend Consultant (Full-Time)
+BlueWave Digital | Pune, India | Jan 2023 - Dec 2025
+- Built customer-facing web portals in React, TypeScript, and Next.js styled with Tailwind CSS.
+- Integrated GraphQL APIs and optimized server-side rendering performance for global retail traffic.
+
+Full-Stack Developer (Full-Time)
+TechCraft Solutions | Mumbai, India | Jan 2021 - Jun 2024
+- Developed backend services in Node.js and Express connected to PostgreSQL and MongoDB databases.
+- Containerized production applications with Docker and managed deployments on AWS.
+
+EDUCATION
+B.E. in Computer Science, Pune Institute of Computer Technology | 2016 - 2020

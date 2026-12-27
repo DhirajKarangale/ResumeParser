@@ -16,15 +16,23 @@ def parse_error(error):
         "authentication",
         "expired",
         "revoked",
-        "rate_limit",
-        "rate limit",
-        "quota",
     ]
-    if re.search(r"\b(401|403|429)\b", err):
+    if re.search(r"\b(401|403)\b", err):
         return LLMErrorType.KEY_EXPIRED
     for w in key_words:
         if w in err:
             return LLMErrorType.KEY_EXPIRED
+
+    rate_words = [
+        "rate_limit",
+        "rate limit",
+        "quota",
+    ]
+    if re.search(r"\b429\b", err):
+        return LLMErrorType.RATE_LIMITED
+    for w in rate_words:
+        if w in err:
+            return LLMErrorType.RATE_LIMITED
 
     model_words = [
         "request too large",

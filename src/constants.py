@@ -4,6 +4,7 @@ from pydantic import BaseModel
 
 class LLMErrorType(Enum):
     KEY_EXPIRED = "key_expired"
+    RATE_LIMITED = "rate_limited"
     MODEL_UNAVAILABLE = "model_unavailable"
     GROQ_UNAVAILABLE = "groq_unavailable"
     INVALID_REQUEST = "invalid_request"

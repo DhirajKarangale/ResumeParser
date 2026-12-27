@@ -43,10 +43,10 @@ Rules:
 - name and email: use the candidate's own name and email from the header/contact section; ignore names or emails of references, managers, or supervisors.
 - skills:
   - Extract ALL concrete technical and domain skills explicitly mentioned across ALL sections (headers, headings, Skills, Summary, Experience, Projects, and Achievements—do not stop at the Skills section; scan every heading and bullet for additional tools, techniques, platforms, databases, models, providers, and acronyms): languages, frameworks, libraries, platforms, operating systems, tools, software, cloud services, databases, AI/ML models, algorithms, protocols, standards, and named technical methodologies (even when lowercase inside Summary or Experience).
-  - Preserve full multi-word skill names as written (do not truncate trailing words), and keep adjacent providers and models separate as individual items (e.g., "Groq Llama" -> "Groq", "Llama").
+  - Preserve full multi-word skill names exactly as written (do not truncate trailing words, e.g., keep "REST APIs" instead of "REST"), and keep adjacent providers and models separate as individual items (e.g., "Groq Llama" -> "Groq", "Llama").
   - Exclude:
     - companies, schools, locations, awards, metrics, and names of projects, apps, or custom packages built by the candidate;
-    - job duties, action descriptions, plain file formats, vague category words even when capitalized (such as "Tools", "Software", "Systems"), generic media/campaign channels or prose modifiers (such as generic servers, hashes, or index types), and ordinary words used as verbs or everyday prose.
+    - job titles or role-title words when they appear only as a job title (unless separately mentioned as a skill), job duties, action descriptions, business/industry verticals (e.g., "B2B payments"), descriptive summary phrases (e.g., "electronic health record optimization", "compliance analytics"), plain file formats, vague category words even when capitalized (such as "Tools", "Software", "Systems"), generic media/campaign channels or prose modifiers (such as generic servers, hashes, or index types), and ordinary words used as verbs or everyday prose.
   - Parentheses and deduplication:
     - Abbreviation/alias: for "Full Name (Abbr)", output ONLY the spelled-out "Full Name", never "Abbr".
     - Sub-skills: for "Parent (A, B)", output "Parent", "A", and "B" separately (e.g., "Python (FastAPI, Pytest)" -> "Python", "FastAPI", "Pytest").

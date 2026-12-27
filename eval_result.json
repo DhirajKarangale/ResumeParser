@@ -1,0 +1,1006 @@
+{
+  "overall_metrics": {
+    "total_resumes": 20,
+    "exact_matches": 14,
+    "name_accuracy": 100.0,
+    "email_accuracy": 100.0,
+    "exp_accuracy": 100.0,
+    "skills_avg_f1": 98.29,
+    "overall_accuracy": 99.57,
+    "wall_time_sec": 94.36
+  },
+  "results": [
+    {
+      "filename": "1.txt",
+      "score": 97.42,
+      "exact_match": false,
+      "name": {
+        "correct": "Dhiraj Karangale",
+        "matched": true
+      },
+      "email": {
+        "correct": "dakarangale02@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 2.4,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Python",
+          "AsyncIO",
+          "SQL",
+          "TypeScript",
+          "JavaScript",
+          "Data Structures & Algorithms",
+          "System Design",
+          "Generative AI",
+          "Agentic AI",
+          "LLMs",
+          "AI Agents",
+          "Agentic Workflows",
+          "LLM Orchestration",
+          "Multi-Agent",
+          "ReAct",
+          "Map-Reduce",
+          "LangGraph",
+          "LangChain",
+          "Model Context Protocol",
+          "Claude Agent SDK",
+          "Google ADK",
+          "A2A Protocol",
+          "Tools",
+          "Function Calling",
+          "Web Search",
+          "Web Scraping",
+          "Agent Memory",
+          "LLM Gateway",
+          "Retrieval-Augmented Generation",
+          "Hybrid RAG",
+          "Multimodal RAG",
+          "Vector DB",
+          "Cross-Encoder Reranking",
+          "BM25",
+          "NLP",
+          "Vision-Language Models",
+          "VLMs",
+          "AI Image Forensics",
+          "Fine-tuning",
+          "LoRA",
+          "PEFT",
+          "PyTorch",
+          "Hugging Face",
+          "Faster-Whisper",
+          "OpenAI",
+          "GPT",
+          "Prompt Engineering",
+          "Context Engineering",
+          "Structured Outputs",
+          "Prompt & Semantic Caching",
+          "Token & Latency Optimization",
+          "LLM Evaluation",
+          "LLM Observability",
+          "LLM-as-a-Judge",
+          "LangSmith",
+          "Langfuse",
+          "Ragas",
+          "AI Guardrails",
+          "Prompt Injection Defense",
+          "Zero-Trust RBAC",
+          "FastAPI",
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "REST APIs",
+          "Microservices",
+          "Redis Streams",
+          "Dead-Letter Queues",
+          "Exponential Backoff",
+          "SSE",
+          "WebSockets",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "AWS",
+          "AWS Bedrock",
+          "AWS S3",
+          "GCP",
+          "GCP Vertex AI",
+          "GCP Cloud Run",
+          "Snowflake Cortex",
+          "Intelligent Document Processing",
+          "Text-to-SQL",
+          "Natural Language to SQL",
+          "TF-IDF",
+          "OCR",
+          "Context Compaction",
+          "HITL",
+          "FAISS",
+          "Snowflake",
+          "Snowpark Container Services",
+          "Arctic Embed",
+          "Gemini",
+          "Groq",
+          "Llama",
+          "Pydantic",
+          "Qdrant",
+          "Qwen",
+          "SQLCipher",
+          "Voice AI",
+          "STT",
+          "TTS",
+          "npm",
+          "Anthropic",
+          "Claude"
+        ],
+        "extracted": [
+          "Python",
+          "AsyncIO",
+          "SQL",
+          "TypeScript",
+          "JavaScript",
+          "Data Structures & Algorithms",
+          "System Design",
+          "Generative AI",
+          "LLMs",
+          "AI Agents",
+          "Agentic Workflows",
+          "LLM Orchestration",
+          "Multi-Agent",
+          "ReAct",
+          "Map-Reduce",
+          "LangGraph",
+          "LangChain",
+          "Model Context Protocol",
+          "Claude Agent SDK",
+          "Google ADK",
+          "A2A Protocol",
+          "Function Calling",
+          "Web Search",
+          "Web Scraping",
+          "Agent Memory",
+          "LLM Gateway",
+          "Retrieval-Augmented Generation",
+          "Hybrid RAG",
+          "Multimodal RAG",
+          "Vector DB",
+          "Cross-Encoder Reranking",
+          "BM25",
+          "TF-IDF",
+          "NLP",
+          "Vision-Language Models",
+          "AI Image Forensics",
+          "Fine-tuning",
+          "LoRA",
+          "PEFT",
+          "PyTorch",
+          "Hugging Face",
+          "Faster-Whisper",
+          "OpenAI",
+          "GPT",
+          "Prompt Engineering",
+          "Context Engineering",
+          "Structured Outputs",
+          "Prompt & Semantic Caching",
+          "Token & Latency Optimization",
+          "LLM Evaluation",
+          "LLM Observability",
+          "LLM-as-a-Judge",
+          "LangSmith",
+          "Langfuse",
+          "Ragas",
+          "AI Guardrails",
+          "Zero-Trust RBAC",
+          "FastAPI",
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "REST APIs",
+          "Microservices",
+          "Redis Streams",
+          "Dead-Letter Queues",
+          "Exponential Backoff",
+          "SSE",
+          "WebSockets",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "AWS",
+          "AWS Bedrock",
+          "AWS S3",
+          "GCP",
+          "Vertex AI",
+          "Cloud Run",
+          "Snowflake Cortex",
+          "FAISS",
+          "Snowpark Container Services",
+          "Gemini",
+          "Groq",
+          "Llama",
+          "Qdrant",
+          "VLMs",
+          "SQLCipher",
+          "Qwen",
+          "npm",
+          "OCR"
+        ],
+        "missing": [
+          "Agentic AI",
+          "Tools",
+          "Prompt Injection Defense",
+          "GCP Vertex AI",
+          "GCP Cloud Run",
+          "Intelligent Document Processing",
+          "Text-to-SQL",
+          "Natural Language to SQL",
+          "Context Compaction",
+          "HITL",
+          "Snowflake",
+          "Arctic Embed",
+          "Pydantic",
+          "Voice AI",
+          "STT",
+          "TTS",
+          "Anthropic",
+          "Claude"
+        ],
+        "extra": [
+          "Vertex AI",
+          "Cloud Run"
+        ],
+        "matched": false,
+        "f1": 0.8969
+      }
+    },
+    {
+      "filename": "2.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Meera Sawant",
+        "matched": true
+      },
+      "email": {
+        "correct": "meera.sawant@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 6.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Brand Strategy",
+          "Market Research",
+          "Campaign Management",
+          "Content Marketing",
+          "Search Engine Optimization",
+          "Paid Media",
+          "Google Analytics",
+          "HubSpot",
+          "Salesforce",
+          "Copywriting",
+          "Media Planning",
+          "Budget Forecasting",
+          "Stakeholder Management",
+          "A/B Testing",
+          "Microsoft Excel",
+          "Mailchimp",
+          "Google Ads"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "3.txt",
+      "score": 99.08,
+      "exact_match": false,
+      "name": {
+        "correct": "Rohan Kulkarni",
+        "matched": true
+      },
+      "email": {
+        "correct": "rohan.kulkarni@outlook.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 7.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Java",
+          "Spring Boot",
+          "PostgreSQL",
+          "Apache Kafka",
+          "Docker",
+          "Kubernetes",
+          "Redis",
+          "REST APIs",
+          "Microservices",
+          "Event-Driven Architecture",
+          "JUnit",
+          "Git",
+          "Jenkins",
+          "AWS"
+        ],
+        "extracted": [
+          "Java",
+          "Spring Boot",
+          "PostgreSQL",
+          "Apache Kafka",
+          "Docker",
+          "Kubernetes",
+          "Redis",
+          "REST APIs",
+          "Microservices",
+          "JUnit",
+          "Git",
+          "Jenkins",
+          "AWS"
+        ],
+        "missing": [
+          "Event-Driven Architecture"
+        ],
+        "extra": [],
+        "matched": false,
+        "f1": 0.963
+      }
+    },
+    {
+      "filename": "4.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Priya Nair",
+        "matched": true
+      },
+      "email": {
+        "correct": "priya.nair98@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 2.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "SQL",
+          "Python",
+          "Pandas",
+          "Tableau",
+          "Power BI",
+          "Microsoft Excel",
+          "Data Visualization",
+          "ETL"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "5.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "RAJESH K. GUPTA",
+        "matched": true
+      },
+      "email": {
+        "correct": "rajesh.gupta@proton.me",
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Terraform",
+          "Ansible",
+          "Linux",
+          "AWS",
+          "VPC",
+          "Docker",
+          "Kubernetes",
+          "Prometheus",
+          "Grafana",
+          "Bash",
+          "Python",
+          "GitHub Actions",
+          "Nginx"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "6.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Tanvi Gokhale",
+        "matched": true
+      },
+      "email": {
+        "correct": "tanvi.gokhale@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Figma",
+          "Sketch",
+          "Adobe XD",
+          "User Research",
+          "Wireframing",
+          "Prototyping",
+          "Design Systems",
+          "Usability Testing",
+          "HTML",
+          "CSS",
+          "Accessibility"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "7.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Abhishek Tiwari",
+        "matched": true
+      },
+      "email": {
+        "correct": "abhishek.tiwari.qa@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 4.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Python",
+          "Pytest",
+          "Selenium",
+          "Selenium WebDriver",
+          "Playwright",
+          "Java",
+          "Jenkins",
+          "Postman",
+          "SQL",
+          "API Testing",
+          "CI/CD"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "8.txt",
+      "score": 98.69,
+      "exact_match": false,
+      "name": {
+        "correct": "Sneha Deshpande",
+        "matched": true
+      },
+      "email": {
+        "correct": null,
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Epic EHR",
+          "HL7",
+          "FHIR",
+          "Clinical Documentation",
+          "Clinical Informatics",
+          "HIPAA Compliance",
+          "SQL",
+          "Microsoft Excel",
+          "Data Analysis",
+          "Patient Triage"
+        ],
+        "extracted": [
+          "Epic EHR",
+          "HL7",
+          "FHIR",
+          "Clinical Documentation",
+          "HIPAA Compliance",
+          "SQL",
+          "Microsoft Excel",
+          "Data Analysis",
+          "Patient Triage"
+        ],
+        "missing": [
+          "Clinical Informatics"
+        ],
+        "extra": [],
+        "matched": false,
+        "f1": 0.9474
+      }
+    },
+    {
+      "filename": "9.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": null,
+        "matched": true
+      },
+      "email": {
+        "correct": "pm.candidate2026@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Product Strategy",
+          "Roadmapping",
+          "Jira",
+          "Confluence",
+          "SQL",
+          "Mixpanel",
+          "Amplitude",
+          "Agile",
+          "Scrum",
+          "A/B Testing",
+          "User Stories"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "10.txt",
+      "score": 98.91,
+      "exact_match": false,
+      "name": {
+        "correct": "Arjun Deshmukh",
+        "matched": true
+      },
+      "email": {
+        "correct": "arjun.deshmukh@yahoo.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "React",
+          "TypeScript",
+          "Next.js",
+          "Node.js",
+          "Express",
+          "GraphQL",
+          "MongoDB",
+          "PostgreSQL",
+          "Tailwind CSS",
+          "Server-Side Rendering",
+          "AWS",
+          "Docker"
+        ],
+        "extracted": [
+          "React",
+          "TypeScript",
+          "Next.js",
+          "Node.js",
+          "Express",
+          "GraphQL",
+          "MongoDB",
+          "PostgreSQL",
+          "Tailwind CSS",
+          "AWS",
+          "Docker"
+        ],
+        "missing": [
+          "Server-Side Rendering"
+        ],
+        "extra": [],
+        "matched": false,
+        "f1": 0.9565
+      }
+    },
+    {
+      "filename": "11.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Neha Chavan",
+        "matched": true
+      },
+      "email": {
+        "correct": "neha.chavan@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 4.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Supply Chain Management",
+          "Inventory Optimization",
+          "SAP ERP",
+          "Microsoft Excel",
+          "SQL",
+          "Tableau",
+          "Demand Forecasting",
+          "Six Sigma",
+          "Vendor Management",
+          "Logistics"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "12.txt",
+      "score": 98.81,
+      "exact_match": false,
+      "name": {
+        "correct": "Nikhil Sharma",
+        "matched": true
+      },
+      "email": {
+        "correct": "nikhil.sharma.dev@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 2.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Docker",
+          "Git",
+          "REST APIs",
+          "Unit Testing"
+        ],
+        "extracted": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Scikit-learn",
+          "Pandas",
+          "NumPy",
+          "Docker",
+          "Git",
+          "REST APIs",
+          "Unit Testing",
+          "Machine Learning"
+        ],
+        "missing": [],
+        "extra": [
+          "Machine Learning"
+        ],
+        "matched": false,
+        "f1": 0.9524
+      }
+    },
+    {
+      "filename": "13.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Ananya Iyer",
+        "matched": true
+      },
+      "email": {
+        "correct": "ananya.iyer2026@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 0.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Python",
+          "Java",
+          "React",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "SQL",
+          "MongoDB",
+          "Scikit-learn",
+          "Git"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "14.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Sandeep Patil",
+        "matched": true
+      },
+      "email": {
+        "correct": "s.patil@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.6,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "AWS",
+          "Terraform",
+          "Linux",
+          "VMware",
+          "Active Directory",
+          "PowerShell",
+          "Python",
+          "Networking",
+          "Cisco",
+          "Docker",
+          "Ansible"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "15.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Karan Patel",
+        "matched": true
+      },
+      "email": {
+        "correct": "karan.patel.data@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 6.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Python",
+          "SQL",
+          "Apache Spark",
+          "Airflow",
+          "Snowflake",
+          "dbt",
+          "AWS",
+          "AWS S3",
+          "Redshift",
+          "Kafka",
+          "Docker"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "16.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Shruti Menon",
+        "matched": true
+      },
+      "email": {
+        "correct": "shruti.menon@secmail.org",
+        "matched": true
+      },
+      "experience": {
+        "correct": null,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "SIEM",
+          "Splunk",
+          "CrowdStrike",
+          "Network Security",
+          "Vulnerability Assessment",
+          "Penetration Testing",
+          "Firewall Administration",
+          "Incident Response",
+          "Python",
+          "Wireshark",
+          "ISO 27001"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "17.txt",
+      "score": 98.53,
+      "exact_match": false,
+      "name": {
+        "correct": "Siddharth Rao",
+        "matched": true
+      },
+      "email": {
+        "correct": "siddharth.rao@fastmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 4.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "iOS",
+          "Swift",
+          "Combine",
+          "AVFoundation",
+          "Firebase",
+          "OAuth 2.0",
+          "Fastlane",
+          "GitHub Actions",
+          "SwiftUI",
+          "UIKit",
+          "Core Data",
+          "REST APIs",
+          "GraphQL",
+          "XCTest",
+          "SQLite",
+          "WebSockets",
+          "Docker"
+        ],
+        "extracted": [
+          "iOS",
+          "Swift",
+          "Combine",
+          "AVFoundation",
+          "Firebase analytics",
+          "OAuth 2.0",
+          "Fastlane",
+          "GitHub Actions",
+          "SwiftUI",
+          "UIKit",
+          "Core Data",
+          "REST APIs",
+          "GraphQL",
+          "XCTest",
+          "SQLite",
+          "WebSockets",
+          "Docker"
+        ],
+        "missing": [
+          "Firebase"
+        ],
+        "extra": [
+          "Firebase analytics"
+        ],
+        "matched": false,
+        "f1": 0.9412
+      }
+    },
+    {
+      "filename": "18.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Aditi Chatterjee",
+        "matched": true
+      },
+      "email": {
+        "correct": "aditi.chatterjee@gmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 4.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "Python",
+          "PostgreSQL",
+          "FastAPI",
+          "Docker",
+          "Kubernetes",
+          "Redis",
+          "AWS",
+          "Terraform",
+          "TypeScript",
+          "Linux",
+          "Git"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "19.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Varun Reddy",
+        "matched": true
+      },
+      "email": {
+        "correct": "varun.reddy@pm.me",
+        "matched": true
+      },
+      "experience": {
+        "correct": 5.0,
+        "matched": true
+      },
+      "skills": {
+        "correct": [
+          "AWS",
+          "AWS S3",
+          "AWS EC2",
+          "AWS Lambda",
+          "AWS RDS",
+          "GCP",
+          "BigQuery",
+          "Cloud Run",
+          "Python",
+          "FastAPI",
+          "Pydantic",
+          "Pytest",
+          "SQL",
+          "Terraform",
+          "Infrastructure as Code",
+          "Kubernetes",
+          "Helm",
+          "Docker",
+          "Docker Compose",
+          "PostgreSQL",
+          "Redis",
+          "GitHub Actions"
+        ],
+        "matched": true,
+        "f1": 1.0
+      }
+    },
+    {
+      "filename": "20.txt",
+      "score": 100.0,
+      "exact_match": true,
+      "name": {
+        "correct": "Mahesh Gaikwad",
+        "matched": true
+      },
+      "email": {
+        "correct": "mahesh.gaikwad77@hotmail.com",
+        "matched": true
+      },
+      "experience": {
+        "correct": 4.5,
+        "matched": true
+      },
+      "skills": {
+        "correct": [],
+        "matched": true,
+        "f1": 1.0
+      }
+    }
+  ]
+}
